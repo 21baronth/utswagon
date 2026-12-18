@@ -10,11 +10,13 @@ Read [IndieMax’s Modding Policy](https://steamcommunity.com/sharedfiles/filede
 
 ## Installation
 
+**In-game mod list** · Installer 1.1.1 includes the shared main menu PAK. If you already have the mods, close the game and run Repair.cmd from any current ZIP. For manual installs, copy one [menu PAK](https://21baronth.github.io/utsmods/downloads/UnderTheSand_BaronInstalledMods_40_P.pak) to `UnderTheSandREDUX/Content/Paks`. Keep the original filenames for version labels. Remove the menu PAK with the last mod.
+
 > **Compatibility warning** · Wagon requires exactly one return PAK. Use the one that matches your setup. Add the camper or combined patch when needed. Missing or conflicting patches can affect pickups, returning home or cat interactions.
 
 Close the game and back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames. Use one method.
 
-- **Windows installer 1.1.0** · Extract each ZIP to its own folder outside the game and run Install.cmd. Install the mods you want in any order. Each installer adds required patches and backs up obsolete ones offline. Never copy the entire Patches folder.
+- **Windows installer 1.1.1** · Extract each ZIP to its own folder outside the game and run Install.cmd. Install the mods you want in any order. Each installer adds required patches and backs up obsolete ones offline. Never copy the entire Patches folder.
 - **Manual PAK** · Move earlier versions out of UnderTheSandREDUX/Content/Paks. Copy the main PAK and only the matching files below into that folder. Keep their original filenames. [Select your mods to see every required patch](https://21baronth.github.io/utsmods/#patch-finder).
 - **Changing mods** · After manually adding or removing a main PAK, run Repair.cmd from any current installer. This updates patches without installing the parent mod. Backups go to UnderTheSandREDUX/Content/ModHubBackups. Check the console for warnings before starting the game.
 
@@ -46,14 +48,14 @@ On foot, face open ground. Use Ctrl+1 for the Outback or Ctrl+4 for the Huntress
 
 ## Testing and rollback
 
-Installer 1.1.0 handles patch selection in all 120 installation orders. Repair was checked with all 32 selections. The five main mods are unchanged. The same eight mod and patch files completed an 18.06 km automated drive with a loaded camper, a tunnel crossing, return home and two reloads. Individual combinations have less gameplay coverage.
+Installer 1.1.1 handles patch selection in all 120 installation orders. Repair was checked with all 32 selections. The five main mods are unchanged. The menu was checked in-game with all five mods, partial installs and an empty setup. Before this menu update, the five mods and three compatibility patches completed an 18.06 km automated drive with a loaded camper, a tunnel crossing, return home and two reloads. Individual combinations have less gameplay coverage.
 
 To roll back, close the game, move the new files out of Paks and restore the previous mods and matching save together. Avoid loading your only save without its required mods.
 
 ## SHA-256 checksums
 
 - `UnderTheSand_Wagon_v0.3.11_23_P.pak` · `b370bbc3b48c04269babb1fe183d8861f294778651f9f72c6ab259501d0e4421`
-- `utswagon_v0.3.11_Installer.zip` · `d426e5b6da88420e5c6c084351fd0b700b689134f2d21070dbda80eec3aaed79`
+- `utswagon_v0.3.11_Installer.zip` · `733fc4d84511230ba01635805ce66436fad41e7ff4d2a979ced4245133788ed2`
 - `UnderTheSand_Wagon_Return_Stock_27_P.pak` · `1b4af2d5638130e193be72d118873b0a225aebe9403dc4256d2345bbda443a9d`
 - `UnderTheSand_Wagon_Return_Sierra104_27_P.pak` · `d74a0d079355c3556b4fca00beb1ba93ab8179615938512456ab328b6fa26d00`
 - `UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak` · `5d41ca2a6db97ecd1a2303db22609c2c9bbb6adc9826fc5907901d87c69854ec`
